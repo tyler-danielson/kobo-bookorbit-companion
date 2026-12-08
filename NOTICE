@@ -1,0 +1,18 @@
+Kobo BookOrbit Companion
+Copyright (C) 2026 Kobo BookOrbit Companion contributors
+SPDX-License-Identifier: AGPL-3.0-or-later
+
+This project extends KOReader's native Lua widgets and reader modules.
+KOReader is copyright its contributors and distributed under the GNU Affero
+General Public License, version 3 or later:
+https://github.com/koreader/koreader
+
+The GNU AGPL license text is reproduced verbatim in LICENSE.
+
+BookOrbit integration uses its request API and the installed official plugin's
+catalog interfaces. The official plugin is installed separately and is not
+redistributed here:
+https://bookorbit.app/koreader-plugin
+
+No Amazon/Kindle interface assets, fonts, account keys, or books are included.
+Names identify compatible products and do not imply endorsement.

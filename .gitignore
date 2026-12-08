@@ -1,0 +1,17 @@
+.cache/
+.venv/
+dist/
+__pycache__/
+*.py[cod]
+*.zip
+*.tgz
+*.log
+.DS_Store
+Thumbs.db
+settings.reader.lua*
+*_provision.lua
+*.epub
+*.kepub
+*.pdf
+*.sdr/
+.env*
